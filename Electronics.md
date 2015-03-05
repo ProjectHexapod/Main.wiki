@@ -1,4 +1,4 @@
-Several [Beaglebone Blacks](http://beagleboard.org/BLACK) with a custom [Capes of Stomping](https://github.com/ProjectHexapod/Main/tree/master/electronics/Cape_of_Stomping) are used to control the legs. The cape contains:
+Several [Beaglebone Blacks](http://beagleboard.org/BLACK) with a custom [[Cape of Stomping|Capes of Stomping]] are used to control the legs. The cape contains:
 
 - Solenoid drivers for controlling the hydraulic valves
 - ADCs for reading in string potentiometer sensors
