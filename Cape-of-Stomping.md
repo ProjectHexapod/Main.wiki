@@ -42,3 +42,12 @@ Implementation notes for EEPROM:
 [Adventures in BeagleBone Cape EEPROMs](http://azkeller.com/blog/?p=62)
 [NULLCape](http://papermint-designs.com/community/node/331)
 
+### Rev 1.1 fixes:
+* Diode silkscreen needs polarity marker
+* Diode holes are wrong size
+* Header holes are too small
+* Add RS422 transceivers for SPI
+* Add debug header for SPI MOSI signal
+* Label ports (especially Ethernet)
+* Fix pin numbering for FET’s (swapped drain/source) [Fixed schematic]
+* Miraculously, voltage regulator is ok
