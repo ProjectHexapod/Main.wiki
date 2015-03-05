@@ -15,3 +15,14 @@ The Cape of Stomping and Magnetic Encoder boards include two-pin debug headers f
 
 ![SPI timing](http://i.imgur.com/fft9eBQ.png)
 
+
+### Some good discussions and resources:
+Extending SPI bus:
+http://electronics.stackexchange.com/questions/33125/short-distance-board-to-board-communication
+https://www.ti.com.cn/cn/lit/an/slyt441/slyt441.pdf
+http://www.avrfreaks.net/forum/max-spi-distance 
+
+SPI on BeagleBone Black:
+http://hipstercircuits.com/enable-spi-with-device-tree-on-beaglebone-black-copy-paste/
+http://www.linux.com/learn/tutorials/746860-how-to-access-chips-over-the-spi-on-beaglebone-black 
+
