@@ -1,3 +1,4 @@
+### Overview
 The Cape of Stomping is a custom Beaglebone cape designed for the Beaglebone Black.  
 
 Stompy will use 9 BeagleBone Blacks fitted with Capes of Stomping.  There will be one on each leg populated with 4 solenoid drivers, 2 string pot connections, and a SPI interface for driving the thigh and knee actuators and reading the compliant link deflection.  Two will be located on the chassis for driving the hip yaw pistons.  These two will be populated with 6 solenoid drivers and 3 string pot connections.  The final BeagleBone will also be located on the chassis. It will be a bare-bones board with only 2 solenoid drivers, and will be used for controlling the pump bypass valves.  
