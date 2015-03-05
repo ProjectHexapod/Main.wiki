@@ -28,3 +28,18 @@ SPI on BeagleBone Black:
 http://hipstercircuits.com/enable-spi-with-device-tree-on-beaglebone-black-copy-paste/
 http://www.linux.com/learn/tutorials/746860-how-to-access-chips-over-the-spi-on-beaglebone-black 
 
+### Magnetic Encoder board physical layout
+1.5” x 1.5” board, holes in each corner
+.116” diameter holes (# 32) for thread size 440
+Place center of sensor in center of board
+
+### Magnetic encoder magnet selection
+http://www.digikey.com/Web%20Export/Supplier%20Content/AustriaMicrosystems_961/PDF/austriamicrosystems-AS5XXX-magnet-selection-guide.pdf?redirected=1 
+
+### Recommended magnet: 
+6mm diameter, 2.5mm height, diametrically magnetized Neodymium N35H grade
+ordered: http://www.madscientisthut.com/Shopping/agora.cgi?cart_id=4252133.30523&product=CNC%20/%20Robotic%20Sensors&user4=Sensor%20Magnets&xm=on 
+
+### Magnetic field calculator:
+https://www.kjmagnetics.com/fieldcalculator.asp 
+
