@@ -12,6 +12,10 @@ The cape contains:
 
 An additional Cape will be produced for test purposes.  The test Cape will have the current sensors for pressure transducers populated, and the voltage sense will not be used.  
 
+### List of features
+
+### Ports/cables/connections
+
 ### Power Requirements
 Each Joint Controller draws a maximum of 4A at 12V.  
 The Beaglebone runs on 5V. It BeagleBone draws max ~400mA.  
