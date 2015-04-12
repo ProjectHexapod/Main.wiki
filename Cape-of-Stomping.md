@@ -20,6 +20,7 @@ An additional Cape will be produced for test purposes.  The test Cape will have 
 Each Joint Controller draws a maximum of 4A at 12V.  
 The Beaglebone Board runs on 5V. Each BeagleBone draws max ~400mA.  
 The solenoids run on 12V. Each solenoid draws 1.2A when powered.  A maximum of 3 solenoids can be on at one time per Beaglebone, and a maximum of 18 solenoids can be on for the whole robot. 
+The Cape has a 12V Buck converter to ensure that the solenoid power is a consistent 12V.  Expected battery voltage is around 14V.  
 
 ### SPI vs. I2C for Magnetic Encoder Board
 SPI pros: 
