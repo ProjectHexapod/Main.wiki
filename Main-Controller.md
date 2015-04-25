@@ -3,6 +3,8 @@ The Main Controller will be an [Odroid-XU3](http://www.hardkernel.com/main/produ
 ##Ports
 Power  
 Ethernet  
+Joystick (USB)  
+Other control panel cables  
 
 ##Mechanical
 The board measures approx 3.85" X 2.91" X 1.14".  
