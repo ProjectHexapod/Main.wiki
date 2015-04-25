@@ -28,6 +28,7 @@ Dimensions in inches ^
 
 ### Enclosure
 [Sealed plastic enclosure](http://www.polycase.com/wp-27f#)
+
 [Sealed ports](http://www.polycase.com/cg-series)
 
 ### PCB's
