@@ -6,4 +6,4 @@ Ethernet
 
 ##Mechanical
 The board measures approx 3.85" X 2.91" X 1.14".  
-Use same [Sealed plastic enclosure](http://www.polycase.com/wp-27f#) as the [[Cape of Stomping]]
+Use same [sealed plastic enclosure](http://www.polycase.com/wp-27f#) as the [[Cape of Stomping]]
