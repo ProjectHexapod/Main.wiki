@@ -22,14 +22,14 @@ Engine Control Unit
 ====
 
 Control/sensors for the following
--Rear valve control (how many valves?)
--Tank temperature
--Post-pump temperature
--Hydraulic pressure
--Engine rpm
--Oil pressure (low priority)
--Engine throttle
--Fan control on hydraulics cooler (2x)
--O2 sensor
--System voltage
--System current draw
+- Rear valve control (how many valves?)
+- Tank temperature
+- Post-pump temperature
+- Hydraulic pressure
+- Engine rpm
+- Oil pressure (low priority)
+- Engine throttle
+- Fan control on hydraulics cooler (2x)
+- O2 sensor
+- System voltage
+- System current draw
