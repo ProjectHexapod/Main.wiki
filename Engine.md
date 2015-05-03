@@ -22,7 +22,7 @@ Engine Control Unit
 ====
 
 Control/sensors for the following
-- Rear valve control (how many valves?)
+- Rear valve control (2x)
 - Tank temperature
 - Post-pump temperature
 - Hydraulic pressure
