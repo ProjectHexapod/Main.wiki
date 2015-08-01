@@ -1,3 +1,5 @@
+Pistons
+== 
 Each leg contains 3 hydraulic pistons (model numbers?).
 
 Each piston is controlled by a Hydraforce sp10-47c-8t-n-12ds valve [datasheet](http://www.hydraforce.com/proport/Prop-pdf/2-112-1.pdf). Some key specs are:
@@ -9,5 +11,28 @@ Each piston is controlled by a Hydraforce sp10-47c-8t-n-12ds valve [datasheet](h
 - specs quoted with 100 Hz dither
 
 Pumps
+== 
+TODO
+
+
 Reservoir
-Accumulator...
+==
+TODO
+
+
+Accumulator
+==
+TODO
+
+
+Valves
+==
+TODO
+
+
+Pump Bypass Valves
+== 
+TODO
+
+
+
