@@ -1,10 +1,13 @@
-Several [Beaglebone Blacks](http://beagleboard.org/BLACK) with a custom [[Capes of Stomping|Cape of Stomping]] are used to control the legs. The cape drives the solenoid valves for the hydraulics and passes sensor data back to the central computer via [[Ethernet|Ethernet switch]].  
+Overview
+==
+A [[Main Computer]] located in the [[console]] collects user input and coordinates the motion of the robot.  It communicates via [[Ethernet|Ethernet switch]] with [[leg controllers|Leg Controller]] and [[hip controllers|Hip Controller]], which drive the [[solenoid valves]] for the [[hydraulics]] and collect sensor data from the [[string pots|String Pots]] and [[compliant link sensor]]. The leg and hip controllers consist of [[Beaglebone Blacks]] with [[custom expansion capes| Cape of Stomping]].  
 
-Joint positions are sensed by a string potentiometer ([JX-PA-15-N12-14S-132 and JX-PA-10-N12-14S-132](http://www.unimeasure.com/obj--pdf/jx-pa.pdf), 0-1K range) attached in parallel to a hydraulic valve.
+An [engine controller|Engine Controller] is also located in the console.  It controls the [[pump bypass valves|Hydraulics#pump-bypass-valves]] and throttle, and monitors the tachometer, engine (oil) temperature, hydraulic oil temperature, and hydraulic pressure.   
 
+Pilot controls on the console consist of a joystick, 
 
-Engine Computer
-===
+Engine Controller
+==
 TODO: Digital Tach
 TODO: Throttle control
 TODO: Engine (Oil) Temperature
