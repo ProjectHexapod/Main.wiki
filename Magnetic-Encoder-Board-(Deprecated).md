@@ -1,5 +1,5 @@
 ### Overview
-TBD
+We are no longer using a magnetic encoder to sense the compliant linkage position.  Instead we have moved to a [[Compliant Link Sensor|ER10031 Delphi Ride Height Sensor]].  
 
 ### SPI Connection to Magnetic Encoder Board
 The Cape of Stomping reads the angular position of the parallel linkage on the calf from the Magnetic Encoder board using a SPI interface over Ethernet cable.  The SPI interface uses three signals: MISO (Master In Slave Out), CLK, and CS (Chip Select).  MOSI (Master Out Slave In) is tied high on the Magnetic Encoder board so that the AS5048A will continually be sending back angle data.  The fourth twisted pair in the Ethernet cable will be used to carry 3.3V power.  
