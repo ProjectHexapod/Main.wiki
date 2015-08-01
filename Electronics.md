@@ -4,7 +4,7 @@ A [[Main Computer]] located in the [[console]] collects user input and coordinat
 
 An [[engine controller|Engine Controller]] is also located in the console.  It controls the [[pump bypass valves|Hydraulics#pump-bypass-valves]] and throttle, and monitors the tachometer, engine (oil) temperature, hydraulic oil temperature, and hydraulic pressure.   
 
-Pilot controls on the console consist of a joystick, 
+[[Pilot controls|Console#pilot-controls]] on the console consist of a joystick, soft (safe) E-Stop button, mode switches, and (TBD) a hard E-Stop?. An API will be available for controlling everything via a laptop plugged into the router.
 
 Engine Controller
 ==
