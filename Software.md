@@ -21,36 +21,36 @@ Network
 
 Messages
 ==
-OHSHIT:  Any -> Any
-Telemetry (RPM/oil temp/hydraulics temp/pressure/what else?):  Engine -> Cockpit
-Required flow:  Cockpit -> Engine
-Start/stop:  Cockpit -> Engine
-Desired gate: Cockpit -> Hips, Legs
-Airborne inertia: Cockpit -> Hips, Legs
-Leg's contribution to physics: Legs -> Cockpit
-Hip position: Hips -> Cockpit
+OHSHIT:  Any -> Any  
+Telemetry (RPM/oil temp/hydraulics temp/pressure/what else?):  Engine -> Cockpit  
+Required flow:  Cockpit -> Engine  
+Start/stop:  Cockpit -> Engine  
+Desired gate: Cockpit -> Hips, Legs  
+Airborne inertia: Cockpit -> Hips, Legs  
+Leg's contribution to physics: Legs -> Cockpit  
+Hip position: Hips -> Cockpit  
 
 Startup Procedure
 ==
-Check network
-Compute (and distribute) model (including positions)
-Engage bypass valves
-Start engine
-Disengage bypass valves
-STOMP
-
-Gates
+Check network  
+Compute (and distribute) model (including positions)  
+Engage bypass valves  
+Start engine  
+Disengage bypass valves  
+STOMP  
+  
+Gaits  
 ==
-Tripod
-One up (with any 5+ legs, and 4 legs if the failures are on opposite sides)
+Tripod  
+One up (with any 5+ legs, and 4 legs if the failures are on opposite sides)  
 
 Failure Modes
 ==
-Can't communicate to any host ->  STOP
-String pot out of range  -> STOP
-Engine oil too hot -> STOP, engage bypass valves
-Hydraulic oil too hot -> STOP, engage bypass valves
-Loss of hydraulic pressure -> slow until pressure returns
-Child (requires human in the loop) -> STOP
-Compliant link out of range  -> STOP
-Voltage out of range -> Adjust control, alert user
+Can't communicate to any host ->  STOP  
+String pot out of range  -> STOP  
+Engine oil too hot -> STOP, engage bypass valves  
+Hydraulic oil too hot -> STOP, engage bypass valves  
+Loss of hydraulic pressure -> slow until pressure returns  
+Child (requires human in the loop) -> STOP  
+Compliant link out of range  -> STOP  
+Voltage out of range -> Adjust control, alert user  
