@@ -7,14 +7,6 @@ An [[engine controller|Engine Controller]] is also located in the console.  It c
 ##Pilot Controls
 The [[pilot controls|Console#pilot-controls]] on the console consist of a joystick, soft (safe) E-Stop button, mode switches, and (TBD) a hard E-Stop?. In addition, an API will be available for controlling everything via a laptop plugged into the router.
 
-6x Leg Computer
-===
-4x PWM for valves
-1x analog in for compliant link sensor (w/ 5v to 1.8v divider)
-2x analog in for string pots
-1x analog in for hip string pot (v2) - ???
-TBD: 3 or 1 voltage sensor to eliminate need for 12v supply (v2)
-
 UI
 ===
 Joystick
