@@ -5,4 +5,8 @@ Network switch
 ...  
 
 ## Pilot Controls  
-Joystick...  
+Joystick  
+E stop button for safe stop  
+TBD: maybe a kill-the-power E stop  
+Laptop / API  
+
