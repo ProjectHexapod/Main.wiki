@@ -6,11 +6,3 @@ An [[engine controller|Engine Controller]] is also located in the console.  It c
 
 ##Pilot Controls
 The [[pilot controls|Console#pilot-controls]] on the console consist of a joystick, soft (safe) E-Stop button, mode switches, and (TBD) a hard E-Stop?. In addition, an API will be available for controlling everything via a laptop plugged into the router.
-
-UI
-===
-Joystick
-E stop button for safe stop
-TBD: maybe a kill-the-power E stop
-Laptop / API
-
