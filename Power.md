@@ -10,3 +10,8 @@ TBD
 
 ### Console power analysis  
 TBD  
+
+### Weapons power (future)
+Sound system
+Laser/lights
+Flamethrower  
