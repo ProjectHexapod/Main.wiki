@@ -1,6 +1,8 @@
 ## Leg Controller
-Ethernet  
-	stranded cat6 plenum  
+Ethernet:   
+May switch to stranded cat6 teflon coated cable  
+Standard RJ45 connectors
+
 Power  
 	Boat cable  
 Solenoid  
