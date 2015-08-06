@@ -1,12 +1,16 @@
 **Ethernet**  
 * May switch to stranded cat6 teflon coated cable  
 * Standard RJ45 connectors
+* Cable diameter ?  
+* Use CG-13 port - ? hole  
 
 **Joint Controller Cape to Solenoid**  
 * Rubber coated     
 * ? AWG, 3 conductors, stranded/solid ?  
 * built in flyback diode  
    * Diode part number ? 
+* Cable diameter ?  
+* Use CG-12 port - 0.610" hole  
 * Cape connection  
  * Cable side  
    * Part number ?  
@@ -29,6 +33,8 @@
 
 **Compliant link**  
 * ? AWG, 3 conductors, stranded/solid ?  
+* Cable diameter ? 
+* Use CG-12 port - 0.610" hole  
 * Cape connection (same as string pot)  
  * Cable side 
    * Vampire connector 
@@ -53,6 +59,8 @@
  * Use CG-14 port - 0.82" hole
 * Actually used: 
  * ???
+ * Cable diameter ?
+ * Use CG-14 port - 0.82" hole
 * Connector 
  * Cable side 
    * Part number ?
