@@ -3,7 +3,7 @@
 [[Main Computer]]  
 [[Engine Controller]]  
 [[Router]]  
-[[Console#pilot-controls]]  
+[[Console|Console#pilot-controls]]  
 
 
 ## Pilot Controls  
