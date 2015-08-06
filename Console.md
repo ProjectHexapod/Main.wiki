@@ -2,7 +2,6 @@
 [[Network switch]]  
 [[Main Computer]]  
 [[Engine Controller]]  
-[[Router]]  
 [[Pilot Controls|Console#pilot-controls]]  
 
 
