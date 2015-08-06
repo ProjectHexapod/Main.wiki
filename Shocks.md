@@ -7,3 +7,6 @@ Ridetech 4.1" HQ coilover shocks
 600 lb/in springs
 
 Given ~6000 lb weight of robot, with tripod gate, expect full travel (2460 lbs per leg).
+
+### See also 
+[[Compliant Linkage Sensor]]
