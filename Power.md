@@ -10,6 +10,7 @@ TBD
 
 ### Console power analysis  
 TBD  
+Network Switch
 
 ### Weapons power (future)
 Sound system
