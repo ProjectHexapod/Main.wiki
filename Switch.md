@@ -1,0 +1,1 @@
+The network switch used is a [Cisco SF100D-16 16 port 10/100 switch](http://www.cisco.com/c/en/us/support/switches/sf100d-16-16-port-desktop-10-100-switch/model.html).  
