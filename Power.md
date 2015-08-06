@@ -2,6 +2,8 @@ All electronics on the robot are powered by the engine battery and alternator.  
 
 ### Leg Controller power analysis  
 TBD  
+Beaglebone uses TBD  
+Solenoids use TBD  
 
 ### Hip Controller power analysis  
 TBD  
