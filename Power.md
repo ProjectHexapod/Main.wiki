@@ -10,7 +10,7 @@ TBD
 
 ### Console power analysis  
 TBD  
-Network Switch
+Network Switch - 12V, 1A
 
 ### Weapons power (future)
 Sound system
