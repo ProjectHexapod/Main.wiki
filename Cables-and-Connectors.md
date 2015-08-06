@@ -3,7 +3,7 @@
 * Standard RJ45 connectors
 
 **Power**  
-* Specified: 
+* Specified:  
 ..* [Boat cable](http://www.pacergroup.net/Categories.aspx?Id=Round_Boat_Cable_2_16AWG)   
 ..* 16 AWG, 2 conductors, stranded/solid ?  
 ..* Cable diameter 0.310"
