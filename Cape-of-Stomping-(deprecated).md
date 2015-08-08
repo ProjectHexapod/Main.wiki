@@ -44,3 +44,27 @@ Beaglebone capes typically include an EEPROM chip to store configuration data.  
 Implementation notes for EEPROM:
 [Adventures in BeagleBone Cape EEPROMs](http://azkeller.com/blog/?p=62)
 [NULLCape](http://papermint-designs.com/community/node/331)
+
+
+### Todo  
+
+  **Cape of Stomping Rev2**  
+    - Pick new resistor values for ADC dividers   
+      - See Brett's email  
+      - Done I think?   
+    - Check 12V divider too  
+
+    - Add jumpers for selecting real time processing pins or PWM pins  
+    - add holes for power supply standoffs  
+    - remove power supply  
+    - Remove current sensors  
+
+  **Cape of Stomping PCB updates**  
+    - Space diodes out more  
+    - Space FET's out more  
+    - C12 pads should extend farther from the part  
+    - Add polarity markers to giant surface mount cap footprints (C12, C13)  
+    - Power connector footprint needs shape polarity mark  
+    - Power connector needs room on sides for mating connector tabs  
+    - J1 Solenoid connector footprint is wrong - far row of holes too close  
+
