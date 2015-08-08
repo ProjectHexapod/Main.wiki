@@ -13,7 +13,7 @@
 ## Pilot Controls  
 Joystick  
 E stop button for safe stop  
-TBD: maybe a kill-the-power E stop  
+Soft E-stop button   
 Laptop / API  
 Guages  
 
