@@ -14,7 +14,7 @@ Functions:
 * Receive robot position data from main computer  
 * Compute control loop and update PWM  
 
-The cape has 5V to 1.8V voltage dividers for converting the string pot outputs to a level that the ADC can handle.  It has a TBD to 1.8V voltage divider for the compliant linkage sensor.  
+The string pots are powered at 1.8V.  The compliant linkage sensor operates at 5V, so it requires a voltage divider down to 1.8V for the ADC input.  
 
 ###Enclosure  
 The leg controller will be housed in a [WP-27F sealed polycarbonate enclosure](http://www.polycase.com/wp-27f#).  All connections will be through [sealed cable ports](http://www.polycase.com/cg-series).  
