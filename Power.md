@@ -14,7 +14,7 @@ Total: 4A at 12V (7.6A in error condition)
  * In error conditions up to 6 solenoids could be active  
 
 ### Console power analysis  
-Total: ?
+Total: 11A
 * Network Switch draws 1A at 12V  
 * Main Computer 
  * Beaglebone runs on 5V and draws max 2W - 160mA @12V  
