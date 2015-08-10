@@ -13,7 +13,7 @@
   
 **Non-critical:**  
 * Ignition switch  
-* Design engine control board  
+* Engine control board  
  * pump bypass valves  
    * one PWM each  
  * Throttle servo  
