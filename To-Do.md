@@ -5,24 +5,32 @@
  * Connect power and ethernet  
 * Install network switch  
  * Put in sealed enclosure inside console?  
-* Soft E-stop button for console  
-* Main computer cape  
- * specify pilot control inputs  
- * specify dashboard indicator outputs  
+* Soft E-stop button for console   
 * Manual pump bypass valves (until engine controller board is done)  
+* Finish soldering leg capes  
+* Add voltage sensors to all capes  
+* Wire up switches/ rotary switches for pump bypass valves  
+* Wire in alternator
+* Hip controllers  
+ * Solder hip capes  
+ * Drill out hip enclosures  
+ * Wire up hip solenoids  
+ * Wire up ethernet  
+ * Wire up power  
+ * Wire up string pots  
   
 **Non-critical:**  
-* Ignition switch  
+* Joystick  
 * Engine control board  
  * pump bypass valves  
    * one PWM each  
  * Throttle servo  
  * hydraulic temperature sensor  
  * hydraulic pressur sensor  
- * hydraulic flow sensor?  
  * engine temperature sensor  
  * tachometer  
- * alternator control???  
-* Build manual valve controller pendant   
+ * alternator idiot light  
+* Modify Joel's constant current supply to make it control one whole leg    
  * Connectors for knee, thigh, and hip solenoids  
  * toggle switches to manually move each joint  
+ * dial for current output
