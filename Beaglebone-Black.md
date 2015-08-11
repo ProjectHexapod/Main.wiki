@@ -34,3 +34,7 @@ Engine control unit wants: 2x pwm, 4x analog
 - rpm sensor (analog/digital?)
 - 1x analog input for oil pressure (low priority)
 - 1x analog for O2 sensor  (super low priority)
+
+Beaglebone Black Pinout
+The pinout used by the joint controller capes is shown [here](https://docs.google.com/spreadsheets/d/1CG8xgXGRtoeCA7ZuFVGNa_N_V9jGYhnWNnn_wny53BQ/edit?usp=sharing).  
+A blank copy of the pinout doc can be found [here](https://docs.google.com/spreadsheets/d/1QU2tHidV1_lN741zYD-WfkI5QIskLOjldzwctgzhTMI/edit?usp=sharing).
