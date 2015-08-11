@@ -1,5 +1,7 @@
 All electronics on the robot are powered by the engine battery and alternator.  Power from the battery is broken out in a junction box located under the seat to the six [[leg controllers|Leg Controller]], two [[hip controllers|Hip Controller]], and [[console]].  
 
+The alternator can provide 200A.  
+
 ### Leg Controller power analysis   
 Total: 2.8A at 12V (5.2A in error condition)  
 * Beaglebone runs on 5V and draws max 2W - 160mA @12V  
