@@ -31,8 +31,8 @@
 * M1_OUT2  
 * M2_OUT1  
 * M2_OUT2  
-* SLEW (pull low on cape)  
-* INV (pull low on cape)  
+* ~~SLEW~~ (pulled low on Polulu board)  
+* ~~INV~~ (pulled low on Polulu board)  
 
 **Connectors**
 
