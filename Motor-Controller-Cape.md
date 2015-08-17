@@ -10,7 +10,7 @@
 | ------ | ------- | ------- |    
 | strPot1 | P9_33 | I |   
 | strPot2 | P9_35 | I |  
-| compLink_strPot3 | P9_36 | I |  
+| compLink | P9_36 | I |  
 | M1_IN1 | P9_16 | O | 
 | M1_IN2 | P9_18 | O | 
 | M2_IN1 | P8_15 | O | 
