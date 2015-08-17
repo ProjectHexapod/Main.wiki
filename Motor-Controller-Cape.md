@@ -3,6 +3,31 @@
 **Schematic**
 
 **Pinout**
+| Signal | BBB Pin | BBB I/O |    
+|--------|---------|---------|    
+| strPot1 | P9_33 | I |   
+| strPot2 | P9_35 | I |  
+| compLink_strPot3 | P9_36 | I |  
+| M1_FB | P9_37 | I |  
+| M2_FB | P9_38 | I |  
+| GND | P9_1 or P9_2 | |  
+| 3.3_VDD | P9_3 or P9_4 | O |  
+| M1_PWM_D2 | P8_13 | O |  
+| M2_PWM_D2 | P8_19 | O | 
+| M1_statusFlag | P8_3 | I |  
+| M2_statusFlag | P8_4 | I |  
+| M1_FB | P8_5 | I |  
+| M2_FB | P8_6 | I |  
+| EN | P8_11 | O |  
+
+***External MC33926 Daughtercard connections*** 
+* VIN  
+* M1_OUT1  
+* M1_OUT2  
+* M2_OUT1  
+* M2_OUT2  
+* SLEW (pull low on cape)  
+* INV (pull low on cape)  
 
 **Connectors**
 
