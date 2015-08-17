@@ -11,7 +11,7 @@
 | strPot1 | P9_33 | I |   
 | strPot2 | P9_35 | I |  
 | compLink | P9_36 | I |  
-| M1_IN1 | P9_16 | O | 
+| M1_IN1 | P9_15 | O | 
 | M1_IN2 | P9_18 | O | 
 | M2_IN1 | P8_15 | O | 
 | M2_IN2 | P8_16 | O |
@@ -19,7 +19,7 @@
 | 3.3_VDD | P9_3 or P9_4 | O |  
 | M1_PWM_D2 | P8_13 | O |  
 | M2_PWM_D2 | P8_19 | O | 
-| M1_statusFlag | P9_14 | I |  
+| M1_statusFlag | P9_13 | I |  
 | M2_statusFlag | P8_14 | I |  
 | M1_FB | P9_12 | I |  
 | M2_FB | P8_11 | I |  
