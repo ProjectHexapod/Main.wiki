@@ -4,6 +4,8 @@
 
 **Pinout**
 
+[Beaglebone Pinout matrix](https://docs.google.com/spreadsheets/d/1SLGD6NT7dQgfWosGkbDGTii867sCUvf8pvqceINTAGA/edit?usp=sharing)
+
 | Signal | BBB Pin | BBB I/O |    
 | ------ | ------- | ------- |    
 | strPot1 | P9_33 | I |   
