@@ -7,7 +7,8 @@ Total: 2.8A at 12V (5.2A in error condition)
 * Beaglebone runs on 5V and draws max 2W - 160mA @12V  
 * Each solenoid draws 1.2A  
  * Max 2 solenoids on at once  
- * In error conditions up to 4 solenoids could be active  
+ * In error conditions up to 4 solenoids could be active   
+
 ### Hip Controller power analysis  
 Total: 4A at 12V (7.6A in error condition)  
 * Beaglebone runs on 5V and draws max 2W - 160mA @12V   
