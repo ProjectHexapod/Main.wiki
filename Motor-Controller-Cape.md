@@ -14,7 +14,7 @@
 | M1_IN1 | P9_16 | O | 
 | M1_IN2 | P9_18 | O | 
 | M2_IN1 | P8_15 | O | 
-| M2_IN2 | P9_16 | O |
+| M2_IN2 | P8_16 | O |
 | GND | P9_1 or P9_2 | |  
 | 3.3_VDD | P9_3 or P9_4 | O |  
 | M1_PWM_D2 | P8_13 | O |  
