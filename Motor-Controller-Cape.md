@@ -21,8 +21,8 @@
 | M2_PWM_D2 | P8_19 | O | 
 | M1_statusFlag | P9_13 | I |  
 | M2_statusFlag | P8_14 | I |  
-| M1_FB | P9_12 | I |  
-| M2_FB | P8_11 | I |  
+| M1_feedback | P9_12 | I |  
+| M2_feedback | P8_11 | I |  
 | EN | P8_17 | O |  
 
 ***Other MC33926 Daughtercard connections*** 
