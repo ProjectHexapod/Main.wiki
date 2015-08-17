@@ -3,8 +3,9 @@
 **Schematic**
 
 **Pinout**
+
 | Signal | BBB Pin | BBB I/O |    
-|--------|---------|---------|    
+| ------ | ------- | ------- |    
 | strPot1 | P9_33 | I |   
 | strPot2 | P9_35 | I |  
 | compLink_strPot3 | P9_36 | I |  
@@ -20,7 +21,7 @@
 | M2_FB | P8_6 | I |  
 | EN | P8_11 | O |  
 
-***External MC33926 Daughtercard connections*** 
+***Other MC33926 Daughtercard connections*** 
 * VIN  
 * M1_OUT1  
 * M1_OUT2  
