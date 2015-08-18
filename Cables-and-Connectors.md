@@ -11,15 +11,17 @@
    * Diode part number ?  
 * Cable diameter ?  
 * Use CG-12 port - 0.610" hole  x
-* Connectors - 6 pin, 22 AWG
+* Connectors - 6 pin, 22 AWG - Molex H-DAC 64 series, 30700
  * Cable side  
-   * Part number ?  
-   * crimp pin part number ?   
- * Board side  
-   * Part number ?  
+   * Part number [30700-1060](http://www.mouser.com/Search/ProductDetail.aspx?R=30700-1060virtualkey53850000virtualkey538-30700-1060)  
+   * crimp pin part number ?    
+     * Emailed Molex to get the right crimp terminal
+ * Board side 
+   * Part number [30700-5060](http://www.mouser.com/Search/ProductDetail.aspx?R=30700-5060virtualkey30700-5060virtualkey538-30700-5060)  
  * Board side cable mount option  
    * for protoboard [[Motor Mount Cape]]  
-   * Part number ?  
+   * Part number [30968-1060](http://www.mouser.com/Search/ProductDetail.aspx?R=30968-1060virtualkey30968-1060virtualkey538-30968-1060)  
+   * crimp pin part number ?    
 
 
 **String pots**  
