@@ -8,15 +8,18 @@
 * Rubber coated     
 * ? AWG, 3 conductors, stranded/solid ?  
 * built in flyback diode  
-   * Diode part number ? 
+   * Diode part number ?  
 * Cable diameter ?  
 * Use CG-12 port - 0.610" hole  
-* Cape connection  
+* Connectors - 6 pin, ? AWG
  * Cable side  
    * Part number ?  
    * crimp pin part number ?   
  * Board side  
-   * Part number ? 
+   * Part number ?  
+ * Board side cable mount option  
+   * for protoboard [[Motor Mount Cape]]  
+   * Part number ?  
 
 
 **String pots**  
@@ -26,7 +29,7 @@
 * Use CG-12 port - 0.610" hole  
 * Connectors:  
  * Cable Side  
-   * vampire connectors   
+   * ~~vampire connectors~~   
    * Part number ?  
  * Board side   
    * Part number ?  
@@ -37,7 +40,7 @@
 * Use CG-12 port - 0.610" hole  
 * Cape connection (same as string pot)  
  * Cable side 
-   * Vampire connector 
+   * ~~Vampire connector~~ 
    * Part number ?  
    * crimp pin part number ?   
  * Board side  
