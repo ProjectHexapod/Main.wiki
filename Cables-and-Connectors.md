@@ -19,7 +19,7 @@
  * Board side 
    * Part number [30700-5060](http://www.mouser.com/Search/ProductDetail.aspx?R=30700-5060virtualkey30700-5060virtualkey538-30700-5060)  
  * Board side cable mount option  
-   * for protoboard [[Motor Mount Cape]]  
+   * for protoboard [[Motor Controller Cape]]  
    * Part number [30968-1060](http://www.mouser.com/Search/ProductDetail.aspx?R=30968-1060virtualkey30968-1060virtualkey538-30968-1060)  
    * crimp pin part number ?    
 
