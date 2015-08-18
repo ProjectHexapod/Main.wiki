@@ -6,12 +6,12 @@
 
 **Joint Controller Cape to Solenoid**  
 * Rubber coated     
-* ? AWG, 3 conductors, stranded/solid ?  
+* 2x - 16 or ~22 AWG, 3 conductors ea., stranded/solid ?  
 * built in flyback diode  
    * Diode part number ?  
 * Cable diameter ?  
-* Use CG-12 port - 0.610" hole  
-* Connectors - 6 pin, ? AWG
+* Use CG-12 port - 0.610" hole  x
+* Connectors - 6 pin, 22 AWG
  * Cable side  
    * Part number ?  
    * crimp pin part number ?   
