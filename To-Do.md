@@ -4,6 +4,9 @@
 
 ##Hardware  
 **Critical:**  
+* Get clean current feedback signal signals  
+ * Put in analog filter  
+ * Or - raise PWM rate and do manual dithering
 * Wire up the rest of the legs  
  * Connect power and ethernet  
 * Install network switch  
@@ -11,7 +14,6 @@
 * Soft E-stop button for console   
 * Manual pump bypass valves (until engine controller board is done)  
 * Finish soldering leg capes  
-* Add voltage sensors to all capes  
 * Wire up switches/ rotary switches for pump bypass valves  
 * Wire in alternator
 * Hip controllers  
