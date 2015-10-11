@@ -1,3 +1,6 @@
+##Software  
+* Map PWM names to joint/direction names using symlinks  
+
 
 ##Hardware  
 **Critical:**  
