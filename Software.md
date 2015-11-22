@@ -57,6 +57,6 @@ Voltage out of range -> Adjust control, alert user
 
 Software Process
 ==
-We're using two different work flows for the two different repositories.  The Main repo, which holds all of our legacy code, experiments, and other incomplete solutions and large blobs, can be committed to by anyone in the group (email me and I'll add you).  Similarly, anyone in the group can edit the wiki.
+We're using two different work flows for the two different repositories.  The Main repo, which holds all of our legacy code, experiments, and other incomplete solutions and large blobs, can be committed to by anyone in the group.  Similarly, anyone in the group can edit the wiki, if you can't edit this page email me your github username and I'll get you added.
 
 The bbbStuff repo, on the other hand, contains the critical code that will actually run on the robot and as such requires additional eyes on any changes.  To commit to bbbStuff, fork the repository, clone your fork, make your changes and once you're ready, send a pull request to the ProjectHexapod/bbbStuff repo.  I'll review your changes and if everything looks good I'll merge your changes in.  That way all of the code that runs on the robot is subject to review and revision.
