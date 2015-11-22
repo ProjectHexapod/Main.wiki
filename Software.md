@@ -54,3 +54,9 @@ Loss of hydraulic pressure -> slow until pressure returns
 Child (requires human in the loop) -> STOP  
 Compliant link out of range  -> STOP  
 Voltage out of range -> Adjust control, alert user  
+
+Software Process
+==
+We're using two different work flows for the two different repositories.  The Main repo, which holds all of our legacy code, experiments, and other incomplete solutions and large blobs, can be committed to by anyone in the group (email me and I'll add you).  Similarly, anyone in the group can edit the wiki.
+
+The bbbStuff repo, on the other hand, contains the critical code that will actually run on the robot and as such requires additional eyes on any changes.  To commit to bbbStuff, fork the repository, clone your fork, make your changes and once you're ready, send a pull request to the ProjectHexapod/bbbStuff repo.  I'll review your changes and if everything looks good I'll merge your changes in.  That way all of the code that runs on the robot is subject to review and revision.
