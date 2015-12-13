@@ -16,7 +16,7 @@ Functions:
 
 The string pots are powered at 1.8V.  The compliant linkage sensor operates at 5V, so it requires a voltage divider down to 1.8V for the ADC input.  
 
-**Dithering**
+**Dithering**  
 In some hydraulic PWM systems, dithering is used to prevent stiction in the valves.  We are currently not planning on implementing dithering.  Instead, the PWM rate we chose should provide some of the same effects.  If we do need to implement dithering it can be done in software without hardware changes.  
 
 ###Enclosure  
