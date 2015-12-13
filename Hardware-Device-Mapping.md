@@ -1,0 +1,23 @@
+### PWM Connections  
+| Joint        | Solenoid  | Wire Color |  Motor Controller Pin | Beaglebone Pin | Beaglebone PWM | PWM path                 | Sym link name     |
+|--------------|-----------|------------|-----------------------|----------------|----------------|--------------------------|-------------------|
+| Thigh down   | Thigh S2  | Green      |  M1 Out 2             | P9.22          | ehrpwm0A       | pwmchip0/pwm1/duty_cycle | pwm_thigh_down    |
+| Thigh up     | Thigh S1  | Black      |  M1 Out 1             | P9.21          | ehrpwm0B       | pwmchip0/pwm0/duty_cycle | pwm_thigh_up      |
+| Knee retract | Knee S2   | Green      |  M2 Out 2             | P8.19          | ehrpwm2A       | pwmchip2/pwm0/duty_cycle | pwm_knee_retract  |
+| Knee extend  | Knee S1   | Black      |  M2 Out 1             | P8.13          | ehrpwm2B       | pwmchip2/pwm1/duty_cycle | pwm_knee_extend   |
+
+PWM root path:  
+/sys/class/pwm/  
+
+### Analog Inputs   
+| Sensor           | Analog Input  | Beaglebone Pin | Motor Controller Pin | AIN filename    | Sym link name       |
+|------------------|---------------|----------------|----------------------|-----------------|---------------------|
+| Knee String Pot  | AIN4          | P9.33          |   -                  | in_voltage4_raw | ain_knee_str_pot    |
+| Thigh String Pot | AIN6          | P9.35          |   -                  | in_voltage6_raw | ain_thigh_str_pot   |
+| Complient Link   | AIN5          | P9.36          |   -                  | in_voltage5_raw | ain_complient_link  |
+| Thigh Feedback   | AIN2          | P9.37          | M1 FB                | in_voltage2_raw | ain_thigh_feedback  |
+| Knee Feedback    | AIN3          | P9.38          | M2 FB                | in_voltage3_raw | ain_knee_feedback   |
+| Battery Voltage  | AIN0          | P9.39          |   -                  | in_voltage0_raw | ain_battery_voltage |
+
+Analog input root path:  
+/sys/devices/platform/ocp/44e0d000.tscadc/TI-am335x-adc/iio:device0/  
