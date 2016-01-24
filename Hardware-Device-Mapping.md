@@ -1,3 +1,5 @@
+# Leg Connections  
+
 ### PWM Connections  
 | Joint        | Solenoid  | Wire Color |  Motor Controller Pin | Beaglebone Pin | Beaglebone PWM | PWM path                 | Sym link name     |
 |--------------|-----------|------------|-----------------------|----------------|----------------|--------------------------|-------------------|
@@ -18,6 +20,33 @@ PWM root path:
 | Thigh Feedback   | AIN2          | P9.37          | M1 FB                | in_voltage2_raw | ain_thigh_feedback  |
 | Knee Feedback    | AIN3          | P9.38          | M2 FB                | in_voltage3_raw | ain_knee_feedback   |
 | Battery Voltage  | AIN0          | P9.39          |   -                  | in_voltage0_raw | ain_battery_voltage |
+
+Analog input root path:  
+/sys/devices/platform/ocp/44e0d000.tscadc/TI-am335x-adc/iio:device0/  
+   
+
+
+# Hip connections  
+
+### PWM Connections  
+| Joint              | Solenoid      | Wire Color |  Motor Controller Pin | Beaglebone Pin | Beaglebone PWM | PWM path                 | Sym link name      |
+|--------------------|---------------|------------|-----------------------|----------------|----------------|--------------------------|--------------------|
+| Left Leg Forwards  | Left Leg S2   | Green      |  M1 Out 2             | P9.22          | ehrpwm0A       | pwmchip0/pwm1/duty_cycle | pwm_lleg_forwards  |
+| Left Leg Back      | Left Leg S1   | Black      |  M1 Out 1             | P9.21          | ehrpwm0B       | pwmchip0/pwm0/duty_cycle | pwm_lleg_backwards |
+| Right Leg Forwards | Right Leg S2  | Green      |  M2 Out 2             | P8.19          | ehrpwm2A       | pwmchip2/pwm0/duty_cycle | pwm_rleg_forwards  |
+| Right Leg Back     | Right Leg S1  | Black      |  M2 Out 1             | P8.13          | ehrpwm2B       | pwmchip2/pwm1/duty_cycle | pwm_rleg_backwards |
+
+PWM root path:  
+/sys/class/pwm/  
+
+### Analog Inputs   
+| Sensor               | Analog Input  | Beaglebone Pin | Motor Controller Pin | AIN filename    | Sym link name       |
+|----------------------|---------------|----------------|----------------------|-----------------|---------------------|
+| Left Leg String Pot  | AIN4          | P9.33          |   -                  | in_voltage4_raw | ain_lleg_str_pot    |
+| Right Leg String Pot | AIN6          | P9.35          |   -                  | in_voltage6_raw | ain_rleg_str_pot    |
+| Left Leg Feedback    | AIN2          | P9.37          | M1 FB                | in_voltage2_raw | ain_lleg_feedback   |
+| Right Leg Feedback   | AIN3          | P9.38          | M2 FB                | in_voltage3_raw | ain_rleg_feedback   |
+| Battery Voltage      | AIN0          | P9.39          |   -                  | in_voltage0_raw | ain_battery_voltage |
 
 Analog input root path:  
 /sys/devices/platform/ocp/44e0d000.tscadc/TI-am335x-adc/iio:device0/  
