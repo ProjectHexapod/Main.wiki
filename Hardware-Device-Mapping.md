@@ -11,6 +11,9 @@
 PWM root path:  
 /sys/class/pwm/  
 
+Sym Link Location:
+/mnt/hardware/
+
 ### Analog Inputs   
 | Sensor           | Analog Input  | Beaglebone Pin | Motor Controller Pin | AIN filename    | Sym link name       |
 |------------------|---------------|----------------|----------------------|-----------------|---------------------|
@@ -23,6 +26,28 @@ PWM root path:
 
 Analog input root path:  
 /sys/devices/platform/ocp/44e0d000.tscadc/TI-am335x-adc/iio:device0/  
+
+Sym Link Location:
+/mnt/hardware/
+   
+### GPIO   
+| Sensor        | GPIO     | Beaglebone Pin | Motor Controller Pin | GPIO filename   | Sym link name       |
+|---------------|----------|----------------|----------------------|-----------------|---------------------|
+| M2_statusflag | GPIO0_26 | P8.14          |  M2SF                | gpio26          | gpio_M2_statusflag  |
+| enable pin    | GPIO0_27 | P8.17          |  EN                  | gpio27          | gpio_enable_pin     |
+| M1_statusFlag | GPIO0_31 | P9.13          |  M1SF                | gpio31          | gpio_M1_statusFlag  |
+| DIP switch0   | GPIO0_5  | P9.17          |   -                  | gpio5           | gpio_DIP_switch0    |
+| DIP switch1   | GPIO0_4  | P9.18          |   -                  | gpio4           | gpio_DIP_switch1    |
+| DIP switch2   | GPIO0_13 | P9.19          |   -                  | gpio13          | gpio_DIP_switch2    |
+| DIP switch3   | GPIO0_12 | P9.20          |   -                  | gpio12          | gpio_DIP_switch3    |
+| DIP switch4   | GPIO1_17 | P9.23          |   -                  | gpio17          | gpio_DIP_switch4    |
+| DIP switch5   | GPIO0_15 | P9.24          |   -                  | gpio15          | gpio_DIP_switch5    |
+
+GPIO root path:  
+/sys/class/gpio
+
+Sym Link Location:
+/mnt/hardware/
    
 
 
@@ -39,6 +64,9 @@ Analog input root path:
 PWM root path:  
 /sys/class/pwm/  
 
+Sym Link Location:
+/mnt/hardware/
+
 ### Analog Inputs   
 | Sensor               | Analog Input  | Beaglebone Pin | Motor Controller Pin | AIN filename    | Sym link name       |
 |----------------------|---------------|----------------|----------------------|-----------------|---------------------|
@@ -50,3 +78,26 @@ PWM root path:
 
 Analog input root path:  
 /sys/devices/platform/ocp/44e0d000.tscadc/TI-am335x-adc/iio:device0/  
+
+Sym Link Location:
+/mnt/hardware/
+
+### GPIO   
+| Sensor        | GPIO     | Beaglebone Pin | Motor Controller Pin | GPIO filename   | Sym link name       |
+|---------------|----------|----------------|----------------------|-----------------|---------------------|
+| M2_statusflag | GPIO0_26 | P8.14          |  M2SF                | gpio26          | gpio_M2_statusflag  |
+| enable pin    | GPIO0_27 | P8.17          |  EN                  | gpio27          | gpio_enable_pin     |
+| M1_statusFlag | GPIO0_31 | P9.13          |  M1SF                | gpio31          | gpio_M1_statusFlag  |
+| DIP switch0   | GPIO0_5  | P9.17          |   -                  | gpio5           | gpio_DIP_switch0    |
+| DIP switch1   | GPIO0_4  | P9.18          |   -                  | gpio4           | gpio_DIP_switch1    |
+| DIP switch2   | GPIO0_13 | P9.19          |   -                  | gpio13          | gpio_DIP_switch2    |
+| DIP switch3   | GPIO0_12 | P9.20          |   -                  | gpio12          | gpio_DIP_switch3    |
+| DIP switch4   | GPIO1_17 | P9.23          |   -                  | gpio17          | gpio_DIP_switch4    |
+| DIP switch5   | GPIO0_15 | P9.24          |   -                  | gpio15          | gpio_DIP_switch5    |
+
+GPIO root path:  
+/sys/class/gpio
+
+Sym Link Location:
+/mnt/hardware/
+   
