@@ -1,21 +1,64 @@
 ##Software  
-* Map PWM names to joint/direction names using symlinks  
+* Calibration tests
+ * Joints
+  * create test plan
+  * write calibration scripts
+   * linear position control
+   * angular position control
+   * straight line
+   * sine wave
+   * zero-crossing
+  * deadband parameters from closed loop tests
+ * Compliant links
+  * create test plan
+  * write calibration scripts
+  * linearization?
+ * IMU
+  * Talk to IMU (existing code?)
+  * Calibrate IMU 
+* ROS
+ * Create Robot Definition File
+ * Create Launcher script
+ * set up Gazebo
+ * Physics necessary?
+* Engine Control
+ * throttle control
+ * fan control
+ * pump control
+* Networking
+ * setup hosts files for networking
+* User Interface
+ * import the joystick code
+ * translate joystick input into gait commands (existing code?)
+ * create outputs for dashboard
+* Utilities:
+ * dithering
+ * e-stop
+ * speed ramps
+ * valve controller
+ * get SPI working and reading magnetic encoders
+* port existing code:
+ * import the gait code
+ * import IK (irrelevant thanks to ROS?)
+
+
+* add force inputs to BBB code
+ * what does this mean????
+
+
+
 
 
 ##Hardware  
-**Critical:**  
+###**Critical:**  
 * Get clean current feedback signal signals  
+ * on hold?
  * Put in analog filter  
  * Or - raise PWM rate and do manual dithering
-* Wire up the rest of the legs  
- * Connect power and ethernet  
-* Install network switch  
- * Put in sealed enclosure inside console?  
-* Soft E-stop button for console   
-* Manual pump bypass valves (until engine controller board is done)  
-* Finish soldering leg capes  
-* Wire up switches/ rotary switches for pump bypass valves  
-* Wire in alternator
+* Put network switch in sealed enclosure inside console?  
+* Install (soft) E-stop trigger for console 
+* Replace alternator
+ * Hitachi one-wire
 * Hip controllers  
  * Solder hip capes  
  * Drill out hip enclosures  
@@ -24,8 +67,7 @@
  * Wire up power  
  * Wire up string pots  
   
-**Non-critical:**  
-* Joystick  
+###**Non-critical:**  
 * Engine control board  
  * pump bypass valves  
    * one PWM each  
@@ -35,7 +77,3 @@
  * engine temperature sensor  
  * tachometer  
  * alternator idiot light  
-* Modify Joel's constant current supply to make it control one whole leg    
- * Connectors for knee, thigh, and hip solenoids  
- * toggle switches to manually move each joint  
- * dial for current output
