@@ -2,18 +2,24 @@
 * Calibration tests
     * Joints
         * create test plan
+            * data to collect:
+                * deadband parameters
+                * minimum velocities to overcome stiction
+                * deadband parameters
+            * analysis to complete:
+                * smooth motion
         * write calibration scripts
             * linear position control
             * angular position control
             * straight line
             * sine wave
             * zero-crossing
-        * deadband parameters from closed loop tests
     * Compliant links
         * create test plan
         * write calibration scripts
         * linearization?
     * IMU
+        * create test plan
         * Talk to IMU (existing code?)
         * Calibrate IMU 
 * ROS
