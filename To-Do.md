@@ -5,12 +5,15 @@
             * data to collect:
                 * deadband parameters
                 * minimum velocities to overcome stiction
-                * deadband parameters
+                * stall velocities
+                * ends of travel
             * analysis to complete:
                 * smooth motion
         * write calibration scripts
             * linear position control
             * angular position control
+            * linear velocity control
+            * angular velocity control
             * straight line
             * sine wave
             * zero-crossing
@@ -25,6 +28,7 @@
 * ROS
     * Create Robot Definition File
     * Create Launcher script
+    * Create node files
     * set up Gazebo
     * Physics necessary?
 * Engine Control
@@ -32,7 +36,7 @@
     * fan control
     * pump control
 * Networking
-    * setup hosts files for networking
+    * setup hosts files for networking (complete?)
 * User Interface
     * import the joystick code
     * translate joystick input into gait commands (existing code?)
@@ -41,8 +45,6 @@
     * dithering
     * e-stop
     * speed ramps
-    * valve controller
-    * get SPI working and reading magnetic encoders
 * port existing code:
     * import the gait code
     * import IK (irrelevant thanks to ROS?)
