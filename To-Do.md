@@ -1,49 +1,49 @@
 ##Software  
 * Calibration tests
- * Joints
-  * create test plan
-  * write calibration scripts
-   * linear position control
-   * angular position control
-   * straight line
-   * sine wave
-   * zero-crossing
-  * deadband parameters from closed loop tests
- * Compliant links
-  * create test plan
-  * write calibration scripts
-  * linearization?
- * IMU
-  * Talk to IMU (existing code?)
-  * Calibrate IMU 
+    * Joints
+        * create test plan
+        * write calibration scripts
+            * linear position control
+            * angular position control
+            * straight line
+            * sine wave
+            * zero-crossing
+        * deadband parameters from closed loop tests
+    * Compliant links
+        * create test plan
+        * write calibration scripts
+        * linearization?
+    * IMU
+        * Talk to IMU (existing code?)
+        * Calibrate IMU 
 * ROS
- * Create Robot Definition File
- * Create Launcher script
- * set up Gazebo
- * Physics necessary?
+    * Create Robot Definition File
+    * Create Launcher script
+    * set up Gazebo
+    * Physics necessary?
 * Engine Control
- * throttle control
- * fan control
- * pump control
+    * throttle control
+    * fan control
+    * pump control
 * Networking
- * setup hosts files for networking
+    * setup hosts files for networking
 * User Interface
- * import the joystick code
- * translate joystick input into gait commands (existing code?)
- * create outputs for dashboard
+    * import the joystick code
+    * translate joystick input into gait commands (existing code?)
+    * create outputs for dashboard
 * Utilities:
- * dithering
- * e-stop
- * speed ramps
- * valve controller
- * get SPI working and reading magnetic encoders
+    * dithering
+    * e-stop
+    * speed ramps
+    * valve controller
+    * get SPI working and reading magnetic encoders
 * port existing code:
- * import the gait code
- * import IK (irrelevant thanks to ROS?)
+    * import the gait code
+    * import IK (irrelevant thanks to ROS?)
 
 
 * add force inputs to BBB code
- * what does this mean????
+    * what does this mean????
 
 
 
