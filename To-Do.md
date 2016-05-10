@@ -85,3 +85,4 @@
  * engine temperature sensor  
  * tachometer  
  * alternator idiot light  
+* Look at flyback diodes for solenoids with an oscilloscope to make sure they are fast enough to prevent voltage spikes  
