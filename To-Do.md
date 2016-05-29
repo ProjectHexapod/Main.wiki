@@ -30,7 +30,6 @@
     * Create Launcher script
     * Create node files
     * set up Gazebo
-    * Physics necessary?
 * Engine Control
     * throttle control
     * fan control
