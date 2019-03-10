@@ -14,6 +14,8 @@ The engine controller uses a [CoilX](https://wiki.autosportlabs.com/CoilX) board
 #### Hydraulic Pressure Transducer
 There is a pressure transducer in the hydraulic manifold.
 
+#### IMU
+There is also a [Prop Shield](https://www.pjrc.com/store/prop_shield.html) IMU module.
 
 #### Future functions
 TODO: Throttle control  
